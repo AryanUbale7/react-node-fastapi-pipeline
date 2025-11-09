@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Python virtual environment
+python_service/.venv/
+
+# Python cache
+__pycache__/
+
+# Build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
